@@ -35,5 +35,5 @@ Check M2 on 2026-11-01
 Can I get a refund for a delay on M2 on 2026-11-01? It was not announced in advance.
 To file a complaint, submit the full request (route + date + request to open a ticket), review the reply, then click Confirm complaint ticket.
 
-https://academy.sdaia.gov.sa/
-sdaia.gov.sa
+[https://academy.sdaia.gov.sa/
+sdaia.gov.sa](https://sdaia.gov.sa/ar/Sectors/BuildingCapacity/academy/Pages/default.aspx)
